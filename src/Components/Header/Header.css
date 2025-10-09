@@ -1,0 +1,26 @@
+.header {
+    position: fixed;
+    top: 0;
+    left: 250px;
+    right: 0;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    z-index: 2;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.headerSearch {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: #f3f3f5;
+    width: 400px;
+}
+
+@import "tailwindcss";
