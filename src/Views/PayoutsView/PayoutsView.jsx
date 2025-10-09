@@ -1,5 +1,5 @@
 import React from 'react'
-import './PayoutsView.scss'
+import './PayoutsView.css'
 
 const PayoutsView = () => {
     return (
