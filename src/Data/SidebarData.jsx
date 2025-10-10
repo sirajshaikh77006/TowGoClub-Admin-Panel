@@ -20,47 +20,47 @@ export const SidebarData = [
     {
         title: "Users",
         icon: <PeopleAltOutlinedIcon />,
-        link: "/Users"
+        link: "/users"
     },
 
     {
         title: "Offers",
         icon: <LocalOfferOutlinedIcon />,
-        link: "/Offers"
+        link: "/offers"
     },
 
     {
         title: "Transactions",
         icon: <AccountBalanceWalletOutlinedIcon />,
-        link: "/Transactions"
+        link: "/transactions"
     },
 
     {
         title: "Payouts",
         icon: <PaymentsOutlinedIcon />,
-        link: "/Payouts"
+        link: "/payouts"
     },
 
     {
         title: "Bulk Upload",
         icon: <FileUploadOutlinedIcon />,
-        link: "/Bulk-Upload"
+        link: "/bulk-upload"
     },
 
     {
         title: "Reports",
         icon: <InsertChartOutlinedOutlinedIcon />,
-        link: "/Reports"
+        link: "/reports"
     },
     {
         title: "Settings",
         icon: <SettingsOutlinedIcon />,
-        link: "/Settings"
+        link: "/settings"
     },
     {
         title: "Logs",
         icon: <DescriptionOutlinedIcon />,
-        link: "/Logs"
+        link: "/logs"
     },
 ]
 

@@ -3,7 +3,7 @@ import './DashboardView.css'
 
 const DashboardView = () => {
     return (
-        <div>
+        <div className='text-3xl font-bold underline'>
             <h1>DashboardView</h1>
         </div>
     )

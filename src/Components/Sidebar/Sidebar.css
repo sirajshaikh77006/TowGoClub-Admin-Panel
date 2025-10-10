@@ -37,7 +37,12 @@
     cursor: pointer;
 }
 
-#active {
+.link {
+    width: 250px;
+    height: 100%;
+}
+
+.active {
     background-color: #0f172a;
     /* width: 100%; */
     /* padding: 0px 20px; */
