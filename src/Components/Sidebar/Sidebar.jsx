@@ -28,7 +28,7 @@ const Sidebar = () => {
                         //     // <div className='title'>{item.title}</div> */}
                         // </li>
 
-                        <li key={index} className={`row ${isActive ? 'active' : ''}`}>
+                        <li key={index} className={`row ${isActive ? 'active-one' : ''}`}>
                             <div className='icon'>{item.icon}</div>
                             <Link to={item.link} className='link'>
                                 {/* ✅ Proper navigation */}

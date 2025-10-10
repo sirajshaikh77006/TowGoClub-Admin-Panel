@@ -12,11 +12,50 @@
     background: #f8fafc;
 } */
 
-.users-table {
+.table-wrap {
+    display: flex;
     width: 100%;
+    margin-top: 50px;
     border-collapse: collapse;
     background: #fff;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
     border-radius: 8px;
     overflow: hidden;
+}
+
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.users-table th,
+.users-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.users-table th {
+    background-color: #f9fafb;
+    font-weight: 600;
+}
+
+.users-table tr:hover {
+    background-color: #f1f5f9;
+}
+
+.active {
+    color: green;
+    font-weight: normal;
+
+}
+
+.suspended {
+    color: red;
+    font-weight: normal;
+}
+
+.inactive {
+    color: orange;
+    font-weight: normal;
 }

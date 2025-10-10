@@ -29,7 +29,7 @@ const UsersView = () => {
     }, [query, usersArray])
 
     if (!Array.isArray(usersArray)) {
-        return <div style={{ padding: 20 }}>⚠️ Invalid data format</div>;
+        return <div style={{ padding: 20 }}> Invalid data format</div>;
     }
 
     if (usersArray.length === 0) {
