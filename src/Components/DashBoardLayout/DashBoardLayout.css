@@ -33,3 +33,12 @@
     z-index: 2;
     border-bottom: 1px solid #e8e8e8;
 } */
+
+.main-area-content {
+    margin-left: 250px;
+    margin-top: 64px;
+    padding: 20px;
+    height: calc(100vh - 64px);
+    overflow-y: auto;
+    background-color: #ffffffff;
+}
