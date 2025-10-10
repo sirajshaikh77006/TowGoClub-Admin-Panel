@@ -7,7 +7,7 @@ import ScatterPlot from '../../Components/ScatterPlot/ScatterPlot'
 
 const DashboardView = () => {
     return (
-        <div>
+        <div className='dashboard-container'>
             <div className='card-container'>
 
                 <Card
