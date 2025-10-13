@@ -38,8 +38,6 @@ function App() {
           <Route path="payouts" element={<Payouts />} />
           <Route path="bulk-Upload" element={<BulkUpload />} />
           <Route path="reports" element={<Reports />} />
-          <Route path="settings" element={<Settings />} />
-          <Route path='logs' element={<Logs />} />
         </Route>
       </Routes>
 

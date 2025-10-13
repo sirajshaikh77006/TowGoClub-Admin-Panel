@@ -6,8 +6,7 @@ import AccountBalanceWalletOutlinedIcon from '@mui/icons-material/AccountBalance
 import PaymentsOutlinedIcon from '@mui/icons-material/PaymentsOutlined';
 import FileUploadOutlinedIcon from '@mui/icons-material/FileUploadOutlined';
 import InsertChartOutlinedOutlinedIcon from '@mui/icons-material/InsertChartOutlinedOutlined';
-import SettingsOutlinedIcon from '@mui/icons-material/SettingsOutlined';
-import DescriptionOutlinedIcon from '@mui/icons-material/DescriptionOutlined';
+
 
 
 export const SidebarData = [
@@ -52,16 +51,7 @@ export const SidebarData = [
         icon: <InsertChartOutlinedOutlinedIcon />,
         link: "/reports"
     },
-    {
-        title: "Settings",
-        icon: <SettingsOutlinedIcon />,
-        link: "/settings"
-    },
-    {
-        title: "Logs",
-        icon: <DescriptionOutlinedIcon />,
-        link: "/logs"
-    },
+
 ]
 
 
